@@ -35,6 +35,10 @@ console.log("      Employee Wage Computation");
 console.log("======================================");
 
 // UC4 & UC5
+while (
+    totalEmpHours < MAX_WORKING_HOURS &&
+    totalWorkingDays < MAX_WORKING_DAYS
+) {
     totalWorkingDays++;
 
     // UC1 & UC2
@@ -66,3 +70,4 @@ console.log("======================================");
 
     console.log("Working Hours :", empHours);
     console.log("Daily Wage    : $" + dailyWage);
+}
